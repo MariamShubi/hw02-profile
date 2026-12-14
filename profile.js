@@ -10,4 +10,4 @@ const lastName = "Giorgadze"
 let score = 10;
 sessionsDone = sessionsDone + 1
 console.log(`Hi, I am ${firstName}. and I've done ${sessionsDone} sessions`);
-console.log ( typeof cityName, typeof isStudent, typeof sscore)
+console.log ( typeof cityName, typeof isStudent, typeof score)
